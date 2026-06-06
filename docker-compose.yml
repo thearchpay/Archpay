@@ -1,0 +1,9 @@
+services:
+  api:
+    build: .
+    ports:
+      - "5001:5001"
+    environment:
+      - ARCHPAY_LLM_API_KEY=${ARCHPAY_LLM_API_KEY:-}
+      - ARCHPAY_HOST=0.0.0.0
+    restart: unless-stopped
