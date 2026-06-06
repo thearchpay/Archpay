@@ -1,4 +1,4 @@
-# Archpay
+[# Archpay](https://github.com/thearchpay/Archpay)
 
 **A Solana-native credit and liquidity protocol.** Unlock SOL from the assets you already hold —
 memecoins, tokenized stocks, and other approved Solana tokens — without selling your position. Every
